@@ -1,0 +1,1 @@
+write docs for anti-affinity, alert policies
