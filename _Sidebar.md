@@ -12,3 +12,4 @@
   * [Defining a group hierarchy](./2.6-Defining-a-group-hierarchy)
   * [Billing statistics](./2.9-Billing-statistics)
   * [Server monitoring statistics](./2.10-Server-monitoring-statistics)
+  * [Policies management](./2.11-Policies-management)
