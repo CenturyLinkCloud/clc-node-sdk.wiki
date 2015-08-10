@@ -13,3 +13,4 @@
   * [Billing statistics](./2.9-Billing-statistics)
   * [Server monitoring statistics](./2.10-Server-monitoring-statistics)
   * [Policies management](./2.11-Policies-management)
+  * [Shared Load Balancers management](./2.12-Shared-Load-Balancers)
