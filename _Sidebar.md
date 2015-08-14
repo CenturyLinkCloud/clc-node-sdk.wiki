@@ -4,7 +4,7 @@
   * [Server actions](./2.2-Server-actions)
   * [Managing groups](./2.3-Managing-groups)
   * [Group actions](./2.4-Group-actions)
-  * [Searching templates](./2.7-Searching-templates)
+  * [Searching templates](./2.5-Searching-templates)
   * [Searching data centers](./2.8-Searching-data-centers)
   * [SDK configuration](./2.11-SDK-configuration)
 3. User Guide: Advanced Functions
