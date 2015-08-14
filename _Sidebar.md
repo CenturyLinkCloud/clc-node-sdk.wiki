@@ -8,7 +8,7 @@
   * [Searching data centers](./2.6-Searching-data-centers)
   * [SDK configuration](./2.7-SDK-configuration)
 3. User Guide: Advanced Functions
-  * [Configuring remote servers over SSH](./2.3-Configuring-remote-servers-over-SSH)
+  * [Configuring remote servers over SSH](./3.1-Configuring-remote-servers-over-SSH)
   * [Defining a group hierarchy](./2.6-Defining-a-group-hierarchy)
   * [Billing statistics](./2.9-Billing-statistics)
   * [Server monitoring statistics](./2.10-Server-monitoring-statistics)
