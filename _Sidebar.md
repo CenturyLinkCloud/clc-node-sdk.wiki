@@ -10,7 +10,7 @@
 3. User Guide: Advanced Functions
   * [Configuring remote servers over SSH](./3.1-Configuring-remote-servers-over-SSH)
   * [Defining a group hierarchy](./3.2-Defining-a-group-hierarchy)
-  * [Billing statistics](./2.9-Billing-statistics)
-  * [Server monitoring statistics](./2.10-Server-monitoring-statistics)
-  * [Policies management](./2.13-Policies-management)
-  * [Shared load balancers management](./2.12-Shared-load-balancers)
+  * [Billing statistics](./3.3-Billing-statistics)
+  * [Server monitoring statistics](./3.4-Server-monitoring-statistics)
+  * [Policies management](./3.5-Policies-management)
+  * [Shared load balancers management](./3.6-Shared-load-balancers)
