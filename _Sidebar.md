@@ -2,7 +2,7 @@
 2. User Guide: Basic Functions
   * [Server management](./2.1-Server-management)
   * [Server actions](./2.2-Server-actions)
-  * [Managing groups](./2.4-Managing-groups)
+  * [Managing groups](./2.3-Managing-groups)
   * [Group actions](./2.5-Group-actions)
   * [Searching templates](./2.7-Searching-templates)
   * [Searching data centers](./2.8-Searching-data-centers)
