@@ -6,7 +6,8 @@
   * [Group actions](./2.4-Group-actions)
   * [Searching templates](./2.5-Searching-templates)
   * [Searching data centers](./2.6-Searching-data-centers)
-  * [SDK configuration](./2.7-SDK-configuration)
+  * [Invoice statistics](./2.7-Invoice-statistics)
+  * [SDK configuration](./2.8-SDK-configuration)
 3. User Guide: Advanced Functions
   * [Configuring remote servers over SSH](./3.1-Configuring-remote-servers-over-SSH)
   * [Defining a group hierarchy](./3.2-Defining-a-group-hierarchy)
