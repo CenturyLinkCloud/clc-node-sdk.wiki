@@ -15,3 +15,4 @@
   * [Server monitoring statistics](./3.4-Server-monitoring-statistics)
   * [Policies management](./3.5-Policies-management)
   * [Shared load balancers management](./3.6-Shared-load-balancers)
+  * [Networks management](./3.7-Network-management)
